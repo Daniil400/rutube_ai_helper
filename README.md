@@ -225,15 +225,15 @@ rutube-ai-helper/
 
 Если у вас есть вопросы или предложения, вы можете связаться с командой разработчиков:
 
-### 🍊 Лазовский Роман Владимирович
-- **Email**: [r.v.lazovskiy@gmail.com](mailto:r.v.lazovskiy@gmail.com)
-- **Telegram**: [@rvlazovskiy](https://t.me/rvlazovskiy)
-
----
-
 ### 🍊 Кайгородцев Даниил Сергеевич
 - **Email**: [kaigorodtsev-daniil@yandex.ru](mailto:kaigorodtsev-daniil@yandex.ru)
 - **Telegram**: [@d_kaigorodtsev](https://t.me/d_kaigorodtsev)
+
+---
+
+### 🍊 Лазовский Роман Владимирович
+- **Email**: [r.v.lazovskiy@gmail.com](mailto:r.v.lazovskiy@gmail.com)
+- **Telegram**: [@rvlazovskiy](https://t.me/rvlazovskiy)
 
 ---
 
